@@ -1,0 +1,67 @@
+.family-home-container {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.family-card-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 3rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.family-img {
+
+    grid-column: 2;
+    width: 100%;
+    margin: 1rem;
+}
+
+.heading-context {
+    font-size: 2.1rem;
+    font-weight: 500;
+}
+
+.heading-child {
+    font-size: 1.5rem
+}
+
+.bolig-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.solgt-contain {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.salg-contain {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.bolig-context {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.room-cost {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
