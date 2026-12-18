@@ -1,0 +1,98 @@
+.form-container {
+    display: flex;
+    flex-direction: column;
+    width: 47.9166666667%;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 2rem;
+}
+
+.form-container .log-ind {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 58.6956521739%;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 2rem;
+}
+
+.input {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.input input {
+    border: solid;
+    border-color: rgb(209, 224, 230);
+    border-width: 0.1rem;
+    padding-left: 0.5rem;
+    border-style: none;
+    height: 2rem;
+    display: flex;
+}
+
+
+
+.input-button {
+    background-color: #162A41;
+    color: white;
+    padding: 0.5rem;
+}
+
+.form-head {
+    font-size: large;
+    font-weight: 500;
+}
+
+.form-head__span {
+    text-transform: capitalize;
+}
+
+label {
+    text-transform: capitalize;
+}
+
+span {
+    text-transform: capitalize;
+}
+
+.opret {
+    color: rgb(0, 134, 179);
+}
+
+.corp-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    height: 2.4rem;
+}
+
+.corp-title {
+    color: white;
+}
+
+.corp-box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.g {
+    background-color: #DD4B39;
+}
+
+.f {
+    background-color: #3B5999;
+}
+
+.t {
+    background-color: #162A41;
+}

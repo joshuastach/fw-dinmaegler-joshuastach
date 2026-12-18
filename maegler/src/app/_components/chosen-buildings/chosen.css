@@ -1,0 +1,9 @@
+.heading-chosen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.head-chose {
+    font-size: x-large;
+}

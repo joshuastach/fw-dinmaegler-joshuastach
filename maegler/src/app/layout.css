@@ -1,0 +1,26 @@
+/* -- HEADER -- */
+
+.header-one {
+    background-color: #162A41;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    height: 62px
+}
+
+.info {
+    display: flex;
+    margin-top: auto;
+    margin-bottom: auto;
+
+    align-items: center;
+    gap: 4px;
+}
+
+
+
+.icon-layout {
+    width: 22px;
+    height: 22px;
+}
+
+.header-two {}
